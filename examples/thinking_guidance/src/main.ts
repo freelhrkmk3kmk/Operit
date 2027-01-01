@@ -48,11 +48,11 @@ async function onInputMenuToggle(event) {
       toggles: [
         {
           id: TOGGLE_ID,
-          title: preferredLanguage(event) === "en" ? "Thinking Guidance" : "思考引导",
+          title: preferredLanguage(event) === "en" ? "Thinking Guidance" : "Hướng dẫn suy nghĩ",
           description:
             preferredLanguage(event) === "en"
               ? "Injects <think> guidance for non-reasoning models. Not recommended for native reasoning models."
-              : "为非思考模型注入 <think> 思考引导；不建议对原生思考模型开启。",
+              : "Chèn hướng dẫn suy nghĩ <think> cho mô hình không hỗ trợ suy nghĩ gốc; không khuyến nghị bật cho mô hình có sẵn suy nghĩ.",
           isChecked: enabled,
           slot: "thinking" as const,
         },

@@ -5,12 +5,14 @@
   "api_version": "1.0.0",
   "main": "dist/main.js",
   "display_name": {
-    "zh": "思考引导",
-    "en": "Thinking Guidance"
+    "zh": "Hướng dẫn suy nghĩ",
+    "en": "Thinking Guidance",
+    "vi": "Hướng dẫn suy nghĩ"
   },
   "description": {
-    "zh": "通过输入菜单开关，为非思考模型注入 <think> 思考过程引导。",
-    "en": "Adds an input-menu toggle that injects <think> thinking guidance for non-reasoning models."
+    "zh": "Thêm công tắc trong menu nhập liệu để chèn hướng dẫn suy nghĩ <think> cho mô hình không hỗ trợ suy nghĩ gốc.",
+    "en": "Adds an input-menu toggle that injects <think> thinking guidance for non-reasoning models.",
+    "vi": "Thêm công tắc trong menu nhập liệu để chèn hướng dẫn suy nghĩ <think> cho mô hình không hỗ trợ suy nghĩ gốc."
   },
   "enabled_by_default": true,
   "subpackages": []

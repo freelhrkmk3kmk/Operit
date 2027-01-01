@@ -8576,4 +8576,11 @@
     <string name="thinking_config_placeholder_high_zh">vd: high</string>
     <string name="thinking_config_write_path">Đường dẫn ghi</string>
     <string name="thinking_config_placeholder_high">vd: high</string>
+    <string name="annual_report_entry_description">Mở báo cáo thường niên %1$d</string>
+    <string name="backup_format_csv">CSV</string>
+    <string name="backup_format_csv_desc">Định dạng bảng, phù hợp để lọc và chuyển dữ liệu</string>
+    <string name="data_recovery_configuration_file_domain_issue">Nội dung tệp cấu hình bất thường: %1$s, có thể sửa sau khi giữ bản gốc</string>
+    <string name="tool_permission_confirmation_timeout">Hết thời gian chờ xác nhận thực thi công cụ.</string>
+    <string name="tool_permission_execution_denied">Quyền thực thi công cụ bị từ chối.</string>
+    <string name="tool_permission_overlay_required_for_confirmation">Cần quyền hiển thị lớp phủ để xác nhận thực thi công cụ.</string>
 </resources>
