@@ -19,6 +19,7 @@ object LocaleUtils {
         const val AUTO = "system"
         const val CHINESE = "zh"
         const val ENGLISH = "en"
+        const val VIETNAMESE = "vi"
         const val JAPANESE = "ja"
         const val KOREAN = "ko"
         const val SPANISH = "es"
@@ -44,6 +45,7 @@ object LocaleUtils {
                     Language(LanguageCodes.AUTO, "Follow system", "跟随系统"),
                     Language(LanguageCodes.CHINESE, "Chinese", "中文"),
                     Language(LanguageCodes.ENGLISH, "English", "English"),
+                    Language(LanguageCodes.VIETNAMESE, "Vietnamese", "Tiếng Việt"),
                     Language(LanguageCodes.JAPANESE, "Japanese", "日本語"),
                     Language(LanguageCodes.KOREAN, "Korean", "한국어"),
                     Language(LanguageCodes.SPANISH, "Spanish", "Español"),

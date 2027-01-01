@@ -182,9 +182,9 @@ class ApiPreferences private constructor(private val context: Context) {
         const val DEFAULT_TOOL_PROMPT_ORDER_JSON = "[]"
         const val DEFAULT_FEATURE_TOGGLES_JSON = "{}"
 
-        // API 配置默认值
-        const val DEFAULT_API_ENDPOINT = "https://api.deepseek.com/v1/chat/completions"
-        const val DEFAULT_MODEL_NAME = "deepseek-v4-flash"
+        // API 配置默认值 — Kilo Free (14 live free models, no API key required)
+        const val DEFAULT_API_ENDPOINT = "https://api.kilo.ai/api/gateway/chat/completions"
+        const val DEFAULT_MODEL_NAME = "kilo-auto/free"
 
         private const val TAG = "ApiPreferences"
     }

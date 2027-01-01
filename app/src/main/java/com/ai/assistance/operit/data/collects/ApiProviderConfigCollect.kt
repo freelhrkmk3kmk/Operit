@@ -315,6 +315,9 @@ object ApiProviderConfigs {
     }
 
     fun requiresApiKey(providerType: ApiProviderType, apiEndpoint: String = ""): Boolean {
+        if (apiEndpoint.contains("api.kilo.ai", ignoreCase = true)) {
+            return false
+        }
         if (!get(providerType).requiresApiKey) {
             return false
         }

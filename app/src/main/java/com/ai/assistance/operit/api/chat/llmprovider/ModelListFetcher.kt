@@ -284,7 +284,7 @@ object ModelListFetcher {
                             requestBuilder.addHeader("User-Agent", "Operit/${BuildConfig.VERSION_NAME}")
                         }
                         else -> {
-                            if (apiKey.isNotBlank()) {
+                            if (apiKey.isNotBlank() && !completedEndpoint.contains("api.kilo.ai", ignoreCase = true)) {
                                 AppLogger.d(TAG, "使用Bearer认证方式")
                                 requestBuilder.addHeader("Authorization", "Bearer $apiKey")
                             } else if (providerRequiresApiKey) {

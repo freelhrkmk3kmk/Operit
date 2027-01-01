@@ -355,11 +355,11 @@ AVAILABLE_TOOLS_SECTION""".trimIndent()
     }
 
     // Select appropriate template based on custom template or language preference
-    val templateToUse = if (customSystemPromptTemplate.isNotEmpty()) {
-        customSystemPromptTemplate
-    } else {
-        if (useEnglish) SYSTEM_PROMPT_TEMPLATE else SYSTEM_PROMPT_TEMPLATE_CN
+    // Mod: blank default prompt — returns empty string unless user sets a custom template.
+    if (customSystemPromptTemplate.isBlank()) {
+        return ""
     }
+    val templateToUse = customSystemPromptTemplate
     val workspaceRuleFile =
         WorkspaceRuleFileReader.readWorkspaceRootRuleFile(
             context = context,

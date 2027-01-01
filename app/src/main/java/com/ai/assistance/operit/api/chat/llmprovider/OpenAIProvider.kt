@@ -236,7 +236,7 @@ open class OpenAIProvider(
         builder: Request.Builder,
         currentApiKey: String
     ) {
-        if (currentApiKey.isNotEmpty()) {
+        if (currentApiKey.isNotEmpty() && !apiEndpoint.contains("api.kilo.ai", ignoreCase = true)) {
             builder.addHeader("Authorization", "Bearer $currentApiKey")
         }
     }
